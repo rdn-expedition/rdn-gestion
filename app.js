@@ -2536,7 +2536,7 @@ toggleExpenseExcursionField();
 
 init();
 
-
+/*
 // ===== PAGE RDN PERSONNALISÉE EN CAS DE PERTE DE CONNEXION =====
 // Cette interface remplace l'écran d'erreur interne lorsque l'application
 // a déjà chargé. Pour une erreur de chargement du site GitHub lui-même,
@@ -2612,3 +2612,4 @@ init();
 
   if (navigator.onLine === false) show();
 })();
+*/
